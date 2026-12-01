@@ -1,5 +1,4 @@
-
-<img width="1500" height="500" alt="LinkedIn Banner - Chris Awoke (1500 x 500 px) (2)" src="https://github.com/user-attachments/assets/20a2500d-dab9-4da8-9141-94fee0c9905f" />
+<img width="851" height="315" alt="Facebook Banner - Wikrena Limited" src="https://github.com/user-attachments/assets/f11683d7-529a-4a23-8d0d-86fd5755a0fa" />
 
 
 
