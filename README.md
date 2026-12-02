@@ -4,7 +4,7 @@
 
 ## Data & AI Strategy · Analytics · Business Systems <br/>
 
-I’m Chris Awoke, a founder, data professional, and technology educator working at the intersection of data, AI, business, and technology.
+I’m Chris Awoke, a data professional and technology educator working at the intersection of data, AI, business, and technology.
 I build data-driven products, systems, and learning experiences, and I work with organizations and professionals to turn technology and data into practical business value.
 
 My work spans data analytics, AI strategy, business systems, technology products, and education, with a particular interest in how organizations can build better systems and develop the people who can use them.
