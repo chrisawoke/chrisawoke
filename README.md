@@ -2,19 +2,13 @@
 
 
 
-## Data & AI Strategy · Analytics · Business Systems <br/>
+## Data & Technology Professional | Analytics, AI & Digital Transformation <br/>
 
-I’m Chris Awoke, a data professional and technology educator working at the intersection of data, AI, business, and technology.
-I build data-driven products, systems, and learning experiences, and I work with organizations and professionals to turn technology and data into practical business value.
+I'm Chris Awoke, a data and technology professional with experience in data analytics, technology solutions, digital transformation programmes, and workforce development.
 
-My work spans data analytics, AI strategy, business systems, technology products, and education, with a particular interest in how organizations can build better systems and develop the people who can use them.
+My work focuses on using data, analytics, and technology to solve practical problems, improve decision-making, and support better organisational outcomes. I work across data analytics, business intelligence, analytics engineering, and AI-enabled solutions, with an emphasis on turning data into useful insights, systems, and business value.
 
-### What I Work On
-- 📊 Data analytics and business intelligence
-- 🤖 AI and its application in business
-- ⚙️ Business systems and technology
-- 🚀 Products and digital platforms
-- 🎓 Data and technology education
+My project work includes healthcare systems analytics in Africa, examining healthcare performance and infrastructure, and developing analytical solutions for real-world challenges. I'm also building towards a deeper focus on operational intelligence, industrial technology, and the application of data and AI in the oil and gas sector.
 
 <hr />
 
@@ -31,7 +25,6 @@ My work spans data analytics, AI strategy, business systems, technology products
 <img align="left" alt="CSS" width="30px" style="padding-right:10px;" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a>
 <img align="left" alt="CSS" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pandas/pandas-original.svg" />
 <img align="left" alt="CSS" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/matplotlib/matplotlib-original.svg" />
-<img align="left" alt="CSS" width="35px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" />
 <img align="left" alt="CSS" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/numpy/numpy-original.svg" />
 <img align="left" alt="Git" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" />
 
