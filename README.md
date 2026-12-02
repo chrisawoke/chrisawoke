@@ -15,7 +15,7 @@ My project work includes healthcare systems analytics in Africa, examining healt
 ### Current Work
 - 💻 Co-founder and CEO at [Wikrena Limited](https://wikrena.com), a data education and AI company.
 - 📚 Author of The [Self-Taught Data Analyst](https://paystack.shop/pay/job-ready-analyst), a practical guide for people building careers in data analytics.
-- 🛠️ Building and experimenting with products, data applications, AI tools, and business systems.
+- 🛠️ Daily learning, building and experimenting with products, data applications, AI tools, and business systems.
 
 
 ### Technologies & Tools:
